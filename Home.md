@@ -10,3 +10,6 @@ https://github.com/sohambpatel/PreventativeTests/wiki/How-to-use%3F
 https://github.com/sohambpatel/PreventativeTests/wiki/Useful-Input-data-dumps
 
 ## Miscellaneous or Helpful Links
+https://github.com/sohambpatel/PreventativeTests/wiki/Miscellaneous-or-Helpful-Links
+
+## Tips and Tricks Of using this tool
