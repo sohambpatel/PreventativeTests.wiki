@@ -13,3 +13,4 @@ https://github.com/sohambpatel/PreventativeTests/wiki/Useful-Input-data-dumps
 https://github.com/sohambpatel/PreventativeTests/wiki/Miscellaneous-or-Helpful-Links
 
 ## Tips and Tricks Of using this tool
+https://github.com/sohambpatel/PreventativeTests/wiki/Tips-and-Tricks-Of-using-this-tool
