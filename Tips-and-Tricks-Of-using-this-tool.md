@@ -1,0 +1,1 @@
+### Always run the jar with command line java -jar preventativetestframework.jar, this will enable the console logs to be print and you can refer the same in case of failures or exceptions which has not been a part of UI validations
