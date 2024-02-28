@@ -1,8 +1,7 @@
 # Welcome to the PreventativeTests wiki!
 
-## Overview
-https://github.com/sohambpatel/PreventativeTests/wiki/Overview-of-the-Software
-
+# Your starting point of reading the document should be from readme file which includes the primary details of the project
+[readme](https://github.com/sohambpatel/PreventativeTests/blob/main/README.md)
 ## How to Use?
 https://github.com/sohambpatel/PreventativeTests/wiki/How-to-use%3F
 
